@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verizon Savings Calculator | Clover Growth Partners</title>
+    <!-- CRITICAL: Google Fonts Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'clover-green': '#008037',
+              'secondary-green': '#85DB7D',
+              'brand-black': '#242724',
+              'brand-gray': '#A6A6A6',
+              'brand-white': '#FFFFFF',
+            },
+            fontFamily: {
+              header: ['"League Spartan"', 'sans-serif'],
+              body: ['"Playfair Display"', 'serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom global styles to ensure font consistency if Tailwind misses */
+      body {
+        font-family: "Playfair Display", serif;
+        color: #242724;
+      }
+      h1, h2, h3, h4, h5, h6, .font-header {
+        font-family: "League Spartan", sans-serif;
+      }
+      
+      /* Input range slider customization could go here, but using standard inputs for now */
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "name": "clover-verizon-calculator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A web-based calculator to help businesses estimate savings by switching to the Clover Growth Partners Verizon Business Plan",
+  "type": "module",
+  "author": "Clover Growth Partners",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stanleyf5658-oss/clover-verizon-calculator.git"
+  },
+  "keywords": [
+    "verizon",
+    "calculator",
+    "savings",
+    "business",
+    "mobile",
+    "clover"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
